@@ -1,5 +1,9 @@
 # Development Log – Inquiry Desk with AI
 
+## October 9th, 2026
+
+### v1.1 – Added Home tab for organizational purposes
+
 ## September 28th, 2026
 
 ### Edited the default landing page and set page metadata
