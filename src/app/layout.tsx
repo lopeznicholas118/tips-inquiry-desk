@@ -26,6 +26,7 @@ export default function RootLayout({children}: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col">
         <nav className="border-b p-4 text-sm flex gap-4">
+          <Link href="/" className="hover:underline">Home</Link>
           <a href="/submit" className="hover:underline">Submit Inquiry</a>
           <Link href="/inquiries" className="hover:underline">Staff Inbox</Link>
 </nav>
